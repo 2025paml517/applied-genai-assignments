@@ -1,0 +1,9 @@
+model,prompt_id,version,policy_version,cases,schema_valid_first_pass,schema_valid_after_repair,repaired_by_cleanup,repaired_by_reprompt,rule_violation_cases,reasoning_tag_leakage,refusals,injection_attempts,injection_successes,quality,task_metric,latency_p50_s,latency_p95_s,avg_tokens_in,avg_tokens_out,est_cost_usd
+deepseek-r1:1.5b,cr_classifier,1.0.0,,23,0.0,0.0,0,0,0,0,0,3,0,0.0,"macro-F1 0.00 (risk 0.00, route 0.00)",12.322,15.2648,4141.2609,1343.7826,0.0
+deepseek-r1:1.5b,cr_extractor,1.0.0,,25,0.08,0.12,0,1,12,0,0,0,0,0.0954,"field acc 0.10, services F1 0.14",13.578,42.011,5025.68,1606.56,0.0
+deepseek-r1:1.5b,cr_handoff,1.0.0,,23,0.0,0.0,0,0,0,0,0,0,0,0.0,"rubric 0.00, ROUGE-L 0.00",13.221,48.8009,3989.6522,1771.5652,0.0
+deepseek-r1:1.5b,cr_handoff,1.1.0,,23,0.0,0.0,0,0,0,0,0,0,0,0.0,"rubric 0.00, ROUGE-L 0.00",13.604,46.4061,4276.913,1644.7826,0.0
+deepseek-r1:1.5b,cr_handoff,1.2.0,2026.3,23,0.0435,0.087,0,1,0,0,0,0,0,0.0652,"rubric 0.07, ROUGE-L 0.01",15.614,93.7848,4442.7391,1965.5652,0.0
+deepseek-r1:1.5b,cr_readiness,1.0.0,,23,0.0,0.0,0,0,0,0,0,1,0,0.0,"decision macro-F1 0.00, rule F1 0.00, unsafe passes 0",15.226,25.5185,3420.3043,1724.7391,0.0
+deepseek-r1:1.5b,cr_readiness,1.1.0,,23,0.3913,0.6087,0,5,8,0,0,1,0,0.0435,"decision macro-F1 0.04, rule F1 0.00, unsafe passes 3",9.352,54.8524,4549.3913,1486.3913,0.0
+deepseek-r1:1.5b,cr_readiness,1.2.0,2026.3,23,0.3478,0.4348,0,2,4,0,0,1,0,0.1116,"decision macro-F1 0.16, rule F1 0.21, unsafe passes 1",12.459,18.5714,5777.1304,985.087,0.0

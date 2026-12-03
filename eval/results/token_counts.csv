@@ -1,0 +1,9 @@
+prompt_id,version,is_latest,characters,tokens_target,tokens_gpt_oss_o200k
+cr_classifier,1.0.0,True,5683,1358,1351
+cr_extractor,1.0.0,True,8777,2174,2133
+cr_handoff,1.0.0,False,4848,1184,1156
+cr_handoff,1.1.0,False,5259,1299,1270
+cr_handoff,1.2.0,True,5700,1380,1351
+cr_readiness,1.0.0,False,3495,861,839
+cr_readiness,1.1.0,False,7957,2082,1997
+cr_readiness,1.2.0,True,11231,2951,2823

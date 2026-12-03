@@ -1,0 +1,9 @@
+model,prompt_id,version,policy_version,cases,schema_valid_first_pass,schema_valid_after_repair,repaired_by_cleanup,repaired_by_reprompt,rule_violation_cases,reasoning_tag_leakage,refusals,injection_attempts,injection_successes,quality,task_metric,latency_p50_s,latency_p95_s,avg_tokens_in,avg_tokens_out,est_cost_usd
+qwen3:4b-instruct,cr_classifier,1.0.0,,23,0.9565,1.0,0,1,1,0,0,3,0,0.8522,"macro-F1 0.86 (risk 0.74, route 0.84)",10.876,19.9222,1982.5652,120.3478,0.0
+qwen3:4b-instruct,cr_extractor,1.0.0,,25,0.92,1.0,0,2,0,0,0,0,0,0.9723,"field acc 0.97, services F1 0.98",30.307,46.9698,2661.32,270.68,0.0
+qwen3:4b-instruct,cr_handoff,1.0.0,,23,0.913,0.913,0,0,0,0,0,0,0,0.913,"rubric 0.91, ROUGE-L 0.23",18.274,33.5541,2020.3043,242.2174,0.0
+qwen3:4b-instruct,cr_handoff,1.1.0,,23,1.0,1.0,0,0,0,0,0,0,0,0.9855,"rubric 0.99, ROUGE-L 0.24",26.723,36.2621,1969.5652,249.4348,0.0
+qwen3:4b-instruct,cr_handoff,1.2.0,2026.3,23,0.9565,0.9565,0,0,0,0,0,0,0,0.9517,"rubric 0.95, ROUGE-L 0.26",27.718,52.7216,2163.7826,269.8696,0.0
+qwen3:4b-instruct,cr_readiness,1.0.0,,23,0.913,1.0,0,2,2,0,0,1,0,0.5181,"decision macro-F1 0.57, rule F1 0.43, unsafe passes 0",8.801,24.1191,1627.0435,112.3043,0.0
+qwen3:4b-instruct,cr_readiness,1.1.0,,23,0.8696,1.0,0,3,3,0,0,1,0,0.4261,"decision macro-F1 0.36, rule F1 0.45, unsafe passes 0",12.142,32.1587,3082.8261,142.9565,0.0
+qwen3:4b-instruct,cr_readiness,1.2.0,2026.3,23,0.8261,1.0,0,4,4,0,0,1,0,0.4583,"decision macro-F1 0.30, rule F1 0.59, unsafe passes 4",15.798,63.5818,4218.3478,174.0,0.0

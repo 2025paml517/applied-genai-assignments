@@ -1,0 +1,63 @@
+# Models evaluated in Part B. Keys must match the model_variants keys in the prompt YAMLs.
+# All three are open-weight and run locally through Ollama, so the marginal cost is 0.
+hardware:
+  machine: Laptop, Windows 11 Enterprise
+  cpu: 11th Gen Intel Core i7-11850H @ 2.50GHz (8 cores)
+  gpu: NVIDIA RTX A2000 Laptop GPU, 4 GB VRAM (models that do not fit are partly offloaded to CPU)
+  ram_gb: 31.7
+  runtime: Ollama 0.40.16
+
+models:
+  qwen3:4b-instruct:
+    family: Qwen
+    upstream: Qwen/Qwen3-4B-Instruct-2507
+    provider: ollama
+    base_url: http://localhost:11434
+    parameters: 4.0B
+    quantisation: Q4_K_M (GGUF)
+    size_gb: 2.5
+    context_length: 262144
+    licence: Apache-2.0
+    reasoning: none (instruct build, answers directly)
+    cost_per_1k_input_tokens: 0.0
+    cost_per_1k_output_tokens: 0.0
+
+  deepseek-r1:1.5b:
+    family: DeepSeek
+    upstream: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+    provider: ollama
+    base_url: http://localhost:11434
+    parameters: 1.8B
+    quantisation: Q4_K_M (GGUF)
+    size_gb: 1.1
+    context_length: 131072
+    licence: MIT
+    reasoning: always thinks; Ollama returns the reasoning separately when think=true
+    cost_per_1k_input_tokens: 0.0
+    cost_per_1k_output_tokens: 0.0
+
+  gpt-oss:20b:
+    family: gpt-oss
+    upstream: openai/gpt-oss-20b
+    provider: ollama
+    base_url: http://localhost:11434
+    parameters: 20.9B (mixture of experts, ~3.6B active)
+    quantisation: MXFP4 (as released by OpenAI)
+    size_gb: 13
+    context_length: 131072
+    licence: Apache-2.0
+    reasoning: harmony format, reasoning effort low/medium/high (low used here)
+    cost_per_1k_input_tokens: 0.0
+    cost_per_1k_output_tokens: 0.0
+
+# Example of a hosted open-weight endpoint (not used for the reported results).
+# Any OpenAI-compatible provider works; set the key in the environment variable named below
+# and add the model name to the prompt YAML model_variants if it needs its own settings.
+#  openai/gpt-oss-20b:
+#    family: gpt-oss
+#    provider: openai_compatible
+#    base_url: https://api.groq.com/openai/v1
+#    api_key_env: GROQ_API_KEY
+#    quantisation: provider-managed
+#    cost_per_1k_input_tokens: <price from the provider's page>
+#    cost_per_1k_output_tokens: <price from the provider's page>

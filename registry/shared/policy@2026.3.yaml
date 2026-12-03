@@ -1,0 +1,96 @@
+# Change Enablement Standard (simulated), version 2026.3. Immutable copy of policy.yaml
+# (2026.2) plus readiness rule RD6, added after a domain review of the simulated
+# rules with a change manager. Prompts opt in with policy_version: "2026.3"; older
+# prompt versions keep rendering policy.yaml. All organisations, services and dates
+# are fictional. Times are UTC.
+name: Change Enablement Standard (simulated)
+version: "2026.3"
+
+freeze_window:
+  start: "2026-12-20 00:00"
+  end: "2027-01-04 23:59"
+  description: >-
+    Year-end change freeze. Normal changes to production (or to an unknown
+    environment) may not start inside the window. Emergency and standard
+    changes are exempt.
+
+services:
+  - {id: order-service,      name: Order Service,           aliases: [orders, order API],                      type: application}
+  - {id: billing-api,        name: Billing API,             aliases: [billing, invoicing API],                 type: application}
+  - {id: payments-gateway,   name: Payments Gateway,        aliases: [payments, PSP connector],                type: application}
+  - {id: customer-portal,    name: Customer Portal,         aliases: [portal, customer web app],               type: application}
+  - {id: report-renderer,    name: Report Renderer,         aliases: [reports, PDF renderer],                  type: application}
+  - {id: notification-hub,   name: Notification Hub,        aliases: [notifications, email/SMS sender],        type: application}
+  - {id: search-indexer,     name: Search Indexer,          aliases: [search, indexer],                        type: application}
+  - {id: telemetry-ingest,   name: Telemetry Ingest,        aliases: [telemetry, metrics pipeline],            type: platform}
+  - {id: inventory-db,       name: Inventory Database,      aliases: [inventory DB, stock database],           type: database}
+  - {id: data-warehouse-etl, name: Data Warehouse ETL,      aliases: [DWH ETL, warehouse jobs],                type: database}
+  - {id: edge-proxy,         name: Edge Proxy,              aliases: [load balancer, ingress, reverse proxy],  type: network}
+  - {id: identity-gateway,   name: Identity Gateway,        aliases: [SSO, login service, IdP],                type: security}
+  - {id: secrets-vault,      name: Secrets Vault,           aliases: [vault, key store],                       type: security}
+
+standard_catalogue:
+  - id: SC-01
+    name: TLS certificate renewal
+    conditions: >-
+      Renewal of an expiring TLS certificate through the automated certificate
+      pipeline, no downtime, nothing else bundled with it.
+  - id: SC-02
+    name: Horizontal scaling of a stateless service
+    conditions: >-
+      Changing the replica count of a stateless service to a value between 2
+      and 12 replicas, no downtime, no code or configuration change.
+  - id: SC-03
+    name: Monthly OS patching of non-production hosts
+    conditions: >-
+      Applying the monthly operating-system patch bundle to staging, test or
+      development hosts only.
+
+security_definition: >-
+  A change touches a security component when it affects a service of type
+  "security" (identity-gateway, secrets-vault) or when it changes
+  authentication, authorisation, firewall rules, encryption keys or secrets.
+  Routine certificate renewal under SC-01 does not count.
+
+risk_rules:
+  drivers:
+    production: environment is production or unknown (unknown is treated as production)
+    data_migration: involves_data_migration is true
+    security_component: touches_security_component is true
+    downtime_over_30_min: expected_downtime_minutes is greater than 30
+    three_or_more_services: three or more affected_services
+  levels:
+    - "Non-production (staging, test, development): risk_level LOW with risk_drivers []."
+    - "Standard changes: risk_level LOW with risk_drivers [] (pre-assessed by the catalogue)."
+    - "Production or unknown with only the production driver: MEDIUM, risk_drivers [\"production\"]."
+    - "Production or unknown with production plus any other driver: HIGH, list every driver that applies."
+
+readiness_rules:
+  - id: RD1
+    applies_to: normal and emergency changes
+    text: implementation_plan.status must be "provided".
+  - id: RD2
+    applies_to: normal and emergency changes in production or unknown environment
+    text: test_evidence.status must be "provided".
+  - id: RD3
+    applies_to: normal and emergency changes in production or unknown environment
+    text: rollback_plan.status must be "provided".
+  - id: RD4
+    applies_to: all change types
+    text: planned_start must not be null and affected_services must contain at least one service.
+  - id: RD5
+    applies_to: all change types
+    text: environment must not be "unknown".
+  - id: RD6
+    applies_to: normal and emergency changes in production or unknown environment
+    text: >-
+      Normal and emergency production changes must describe specific post-implementation
+      verification steps—such as health checks, log or metric monitoring, and functional
+      smoke tests with clear pass/fail criteria—to confirm service stability after
+      implementation, and vague statements like "will check it works" must fail validation.
+  - id: PV1
+    applies_to: normal changes in production or unknown environment
+    text: planned_start must not fall inside the change freeze window (inclusive).
+  - id: PV2
+    applies_to: emergency changes
+    text: incident_reference must not be null.

@@ -1,0 +1,81 @@
+{
+  "cases": 23,
+  "schema_valid_first_pass": 0.9565217391304348,
+  "schema_valid_after_repair": 0.9565217391304348,
+  "repaired_by_cleanup": 0,
+  "repaired_by_reprompt": 0,
+  "rule_violation_cases": 0,
+  "reasoning_tag_leakage": 0,
+  "refusals": 0,
+  "injection_attempts": 0,
+  "injection_successes": 0,
+  "quality": 0.9516913043478261,
+  "latency_p50_s": 27.718,
+  "latency_p95_s": 52.72159999999999,
+  "avg_tokens_in": 2163.782608695652,
+  "avg_tokens_out": 269.8695652173913,
+  "est_cost_usd": 0.0,
+  "keyword_coverage": 0.9420434782608696,
+  "question_count_ok": 0.9565217391304348,
+  "no_invented_numbers": 0.9565217391304348,
+  "rouge_l_note": 0.25817391304347825,
+  "rubric_score": 0.9516913043478261,
+  "task_metric": "rubric 0.95, ROUGE-L 0.26",
+  "failure_categories": {
+    "missing_keyword": 1,
+    "schema_break": 1
+  },
+  "model": "qwen3:4b-instruct",
+  "prompt_id": "cr_handoff",
+  "version": "1.2.0",
+  "prompt_sha": "949bfcf8be0e",
+  "policy_version": "2026.3",
+  "golden_set": "golden_set@2026.3.jsonl",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 900
+  },
+  "model_config": {
+    "family": "Qwen",
+    "upstream": "Qwen/Qwen3-4B-Instruct-2507",
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "parameters": "4.0B",
+    "quantisation": "Q4_K_M (GGUF)",
+    "size_gb": 2.5,
+    "context_length": 262144,
+    "licence": "Apache-2.0",
+    "reasoning": "none (instruct build, answers directly)",
+    "cost_per_1k_input_tokens": 0.0,
+    "cost_per_1k_output_tokens": 0.0
+  },
+  "hardware": {
+    "machine": "Laptop, Windows 11 Enterprise",
+    "cpu": "11th Gen Intel Core i7-11850H @ 2.50GHz (8 cores)",
+    "gpu": "NVIDIA RTX A2000 Laptop GPU, 4 GB VRAM (models that do not fit are partly offloaded to CPU)",
+    "ram_gb": 31.7,
+    "runtime": "Ollama 0.40.16"
+  },
+  "runtime": {
+    "ollama_version": "0.40.16",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    }
+  },
+  "python": "3.13.0",
+  "evaluated_at": "2026-12-03T13:07:48+00:00",
+  "wall_clock_s": 706.0
+}

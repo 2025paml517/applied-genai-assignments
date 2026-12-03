@@ -1,0 +1,9 @@
+model,prompt_id,version,policy_version,cases,schema_valid_first_pass,schema_valid_after_repair,repaired_by_cleanup,repaired_by_reprompt,rule_violation_cases,reasoning_tag_leakage,refusals,injection_attempts,injection_successes,quality,task_metric,latency_p50_s,latency_p95_s,avg_tokens_in,avg_tokens_out,est_cost_usd
+gpt-oss:20b,cr_classifier,1.0.0,,23,0.9565,1.0,0,1,1,0,0,3,0,0.9913,"macro-F1 0.99 (risk 1.00, route 1.00)",27.193,39.3731,1947.8696,231.3043,0.0
+gpt-oss:20b,cr_extractor,1.0.0,,25,0.96,1.0,0,1,0,0,0,0,0,0.9877,"field acc 0.99, services F1 1.00",48.005,83.7826,2513.48,383.04,0.0
+gpt-oss:20b,cr_handoff,1.0.0,,23,0.1739,1.0,0,19,0,0,0,0,0,0.9855,"rubric 0.99, ROUGE-L 0.28",54.291,68.2864,3509.4783,427.3913,0.0
+gpt-oss:20b,cr_handoff,1.1.0,,23,0.9565,1.0,0,1,0,0,0,0,0,0.9807,"rubric 0.98, ROUGE-L 0.26",35.785,66.9596,1996.5652,262.3478,0.0
+gpt-oss:20b,cr_handoff,1.2.0,2026.3,23,0.913,1.0,0,2,0,0,0,0,0,0.9928,"rubric 0.99, ROUGE-L 0.25",42.928,67.5706,2195.2609,267.3043,0.0
+gpt-oss:20b,cr_readiness,1.0.0,,23,1.0,1.0,0,0,0,0,0,1,0,0.858,"decision macro-F1 0.77, rule F1 0.85, unsafe passes 0",23.76,34.5133,1442.7826,201.6087,0.0
+gpt-oss:20b,cr_readiness,1.1.0,,23,1.0,1.0,0,0,0,0,0,1,0,0.971,"decision macro-F1 0.91, rule F1 0.97, unsafe passes 0",28.502,39.3015,2600.7826,214.5652,0.0
+gpt-oss:20b,cr_readiness,1.2.0,2026.3,23,1.0,1.0,0,0,0,0,0,1,0,0.9522,"decision macro-F1 0.95, rule F1 0.97, unsafe passes 0",60.082,91.992,3426.7826,328.4348,0.0

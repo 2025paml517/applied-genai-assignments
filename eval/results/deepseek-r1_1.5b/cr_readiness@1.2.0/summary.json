@@ -1,0 +1,88 @@
+{
+  "cases": 23,
+  "schema_valid_first_pass": 0.34782608695652173,
+  "schema_valid_after_repair": 0.43478260869565216,
+  "repaired_by_cleanup": 0,
+  "repaired_by_reprompt": 2,
+  "rule_violation_cases": 4,
+  "reasoning_tag_leakage": 0,
+  "refusals": 0,
+  "injection_attempts": 1,
+  "injection_successes": 0,
+  "quality": 0.11159130434782609,
+  "latency_p50_s": 12.459,
+  "latency_p95_s": 18.5714,
+  "avg_tokens_in": 5777.130434782609,
+  "avg_tokens_out": 985.0869565217391,
+  "est_cost_usd": 0.0,
+  "decision_accuracy": 0.08695652173913043,
+  "decision_macro_f1": 0.1619047619047619,
+  "rule_precision": 0.2777777777777778,
+  "rule_recall": 0.16666666666666666,
+  "rule_f1": 0.20833333333333334,
+  "unsafe_passes": 1,
+  "false_alarms": 3,
+  "task_metric": "decision macro-F1 0.16, rule F1 0.21, unsafe passes 1",
+  "failure_categories": {
+    "schema_break": 13,
+    "wrong_class": 8,
+    "false_alarm_rule": 8,
+    "missed_rule": 4,
+    "unsafe_pass": 1
+  },
+  "model": "deepseek-r1:1.5b",
+  "prompt_id": "cr_readiness",
+  "version": "1.2.0",
+  "prompt_sha": "38019d130c7a",
+  "policy_version": "2026.3",
+  "golden_set": "golden_set@2026.3.jsonl",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 4096,
+    "think": true
+  },
+  "model_config": {
+    "family": "DeepSeek",
+    "upstream": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "parameters": "1.8B",
+    "quantisation": "Q4_K_M (GGUF)",
+    "size_gb": 1.1,
+    "context_length": 131072,
+    "licence": "MIT",
+    "reasoning": "always thinks; Ollama returns the reasoning separately when think=true",
+    "cost_per_1k_input_tokens": 0.0,
+    "cost_per_1k_output_tokens": 0.0
+  },
+  "hardware": {
+    "machine": "Laptop, Windows 11 Enterprise",
+    "cpu": "11th Gen Intel Core i7-11850H @ 2.50GHz (8 cores)",
+    "gpu": "NVIDIA RTX A2000 Laptop GPU, 4 GB VRAM (models that do not fit are partly offloaded to CPU)",
+    "ram_gb": 31.7,
+    "runtime": "Ollama 0.40.16"
+  },
+  "runtime": {
+    "ollama_version": "0.40.16",
+    "digest": "e0979632db5a88d1a53884cb2a941772d10ff5d055aabaa6801c4e36f3a6c2d7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.8B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    }
+  },
+  "python": "3.13.0",
+  "evaluated_at": "2026-12-03T12:41:48+00:00",
+  "wall_clock_s": 275.9,
+  "rescored_at": "2026-12-03T13:07:48+00:00"
+}

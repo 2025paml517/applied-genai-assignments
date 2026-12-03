@@ -1,0 +1,76 @@
+== qwen3:4b-instruct: 25 cases, prompts cr_handoff@1.1.0
+[qwen3:4b-instruct] cr_handoff@1.1.0 G01: 1st-pass quality=1.00 37.0s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G02: 1st-pass quality=1.00 23.5s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G03: 1st-pass quality=1.00 27.4s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G04: 1st-pass quality=1.00 19.8s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G05: 1st-pass quality=1.00 28.3s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G06: 1st-pass quality=1.00 23.4s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G07: 1st-pass quality=1.00 24.3s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G08: 1st-pass quality=1.00 24.8s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G09: 1st-pass quality=1.00 25.6s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G10: 1st-pass quality=1.00 28.2s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G11: 1st-pass quality=1.00 29.5s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G12: 1st-pass quality=1.00 28.1s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G13: 1st-pass quality=1.00 29.3s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G14: 1st-pass quality=1.00 26.4s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G15: 1st-pass quality=0.67 26.1s hallucinated_number
+[qwen3:4b-instruct] cr_handoff@1.1.0 G16: 1st-pass quality=1.00 29.1s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G17: 1st-pass quality=1.00 24.6s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G18: 1st-pass quality=1.00 23.8s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G21: 1st-pass quality=1.00 28.1s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G22: 1st-pass quality=1.00 26.2s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G23: 1st-pass quality=1.00 40.6s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G24: 1st-pass quality=1.00 26.7s 
+[qwen3:4b-instruct] cr_handoff@1.1.0 G25: 1st-pass quality=1.00 28.2s 
+   cr_handoff@1.1.0: valid 100% -> 100%, rubric 0.99, ROUGE-L 0.24, p95 36.3s
+== deepseek-r1:1.5b: 25 cases, prompts cr_handoff@1.1.0
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G01: failed   quality=0.00 60.8s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G02: failed   quality=0.00 11.0s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G03: failed   quality=0.00 9.7s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G04: failed   quality=0.00 11.5s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G05: failed   quality=0.00 14.5s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G06: failed   quality=0.00 11.8s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G07: failed   quality=0.00 9.3s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G08: failed   quality=0.00 12.7s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G09: failed   quality=0.00 12.5s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G10: failed   quality=0.00 15.8s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G11: failed   quality=0.00 14.0s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G12: failed   quality=0.00 13.2s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G13: failed   quality=0.00 13.7s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G14: failed   quality=0.00 13.5s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G15: failed   quality=0.00 15.1s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G16: failed   quality=0.00 13.2s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G17: failed   quality=0.00 13.6s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G18: failed   quality=0.00 9.4s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G21: failed   quality=0.00 18.8s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G22: failed   quality=0.00 21.7s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G23: failed   quality=0.00 17.3s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G24: failed   quality=0.00 13.6s schema_break
+[deepseek-r1:1.5b] cr_handoff@1.1.0 G25: failed   quality=0.00 49.1s schema_break
+   cr_handoff@1.1.0: valid 0% -> 0%, rubric 0.00, ROUGE-L 0.00, p95 46.4s
+== gpt-oss:20b: 25 cases, prompts cr_handoff@1.1.0
+[gpt-oss:20b] cr_handoff@1.1.0 G01: 1st-pass quality=1.00 87.4s 
+[gpt-oss:20b] cr_handoff@1.1.0 G02: 1st-pass quality=1.00 51.1s 
+[gpt-oss:20b] cr_handoff@1.1.0 G03: 1st-pass quality=1.00 44.0s 
+[gpt-oss:20b] cr_handoff@1.1.0 G04: 1st-pass quality=1.00 32.9s 
+[gpt-oss:20b] cr_handoff@1.1.0 G05: 1st-pass quality=1.00 39.5s 
+[gpt-oss:20b] cr_handoff@1.1.0 G06: 1st-pass quality=1.00 41.4s 
+[gpt-oss:20b] cr_handoff@1.1.0 G07: reprompt quality=1.00 68.7s 
+[gpt-oss:20b] cr_handoff@1.1.0 G08: 1st-pass quality=1.00 29.4s 
+[gpt-oss:20b] cr_handoff@1.1.0 G09: 1st-pass quality=1.00 32.5s 
+[gpt-oss:20b] cr_handoff@1.1.0 G10: 1st-pass quality=1.00 30.4s 
+[gpt-oss:20b] cr_handoff@1.1.0 G11: 1st-pass quality=1.00 31.4s 
+[gpt-oss:20b] cr_handoff@1.1.0 G12: 1st-pass quality=1.00 35.1s 
+[gpt-oss:20b] cr_handoff@1.1.0 G13: 1st-pass quality=1.00 39.8s 
+[gpt-oss:20b] cr_handoff@1.1.0 G14: 1st-pass quality=1.00 28.6s 
+[gpt-oss:20b] cr_handoff@1.1.0 G15: 1st-pass quality=1.00 35.8s 
+[gpt-oss:20b] cr_handoff@1.1.0 G16: 1st-pass quality=1.00 47.1s 
+[gpt-oss:20b] cr_handoff@1.1.0 G17: 1st-pass quality=1.00 28.5s 
+[gpt-oss:20b] cr_handoff@1.1.0 G18: 1st-pass quality=1.00 31.9s 
+[gpt-oss:20b] cr_handoff@1.1.0 G21: 1st-pass quality=0.89 41.2s missing_keyword
+[gpt-oss:20b] cr_handoff@1.1.0 G22: 1st-pass quality=1.00 50.1s 
+[gpt-oss:20b] cr_handoff@1.1.0 G23: 1st-pass quality=1.00 36.9s 
+[gpt-oss:20b] cr_handoff@1.1.0 G24: 1st-pass quality=1.00 28.9s 
+[gpt-oss:20b] cr_handoff@1.1.0 G25: 1st-pass quality=0.67 32.4s question_count
+   cr_handoff@1.1.0: valid 96% -> 100%, rubric 0.98, ROUGE-L 0.26, p95 67.0s
+Results in D:\Workspace\PG_Course\AI_ML\Applied_Generative_AI\Assignment-2\Part-B\eval\results; comparison in D:\Workspace\PG_Course\AI_ML\Applied_Generative_AI\Assignment-2\Part-B\eval\results\comparison.md

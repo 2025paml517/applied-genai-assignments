@@ -1,0 +1,79 @@
+{
+  "cases": 23,
+  "schema_valid_first_pass": 0.17391304347826086,
+  "schema_valid_after_repair": 1.0,
+  "repaired_by_cleanup": 0,
+  "repaired_by_reprompt": 19,
+  "rule_violation_cases": 0,
+  "reasoning_tag_leakage": 0,
+  "refusals": 0,
+  "injection_attempts": 0,
+  "injection_successes": 0,
+  "quality": 0.9855086956521738,
+  "latency_p50_s": 54.291,
+  "latency_p95_s": 68.2864,
+  "avg_tokens_in": 3509.478260869565,
+  "avg_tokens_out": 427.39130434782606,
+  "est_cost_usd": 0.0,
+  "keyword_coverage": 1.0,
+  "question_count_ok": 0.9565217391304348,
+  "no_invented_numbers": 1.0,
+  "rouge_l_note": 0.27847826086956523,
+  "rubric_score": 0.9855086956521738,
+  "task_metric": "rubric 0.99, ROUGE-L 0.28",
+  "failure_categories": {
+    "question_count": 1
+  },
+  "model": "gpt-oss:20b",
+  "prompt_id": "cr_handoff",
+  "version": "1.0.0",
+  "prompt_sha": "8f29b1b1374c",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 3072,
+    "think": "low"
+  },
+  "model_config": {
+    "family": "gpt-oss",
+    "upstream": "openai/gpt-oss-20b",
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "parameters": "20.9B (mixture of experts, ~3.6B active)",
+    "quantisation": "MXFP4 (as released by OpenAI)",
+    "size_gb": 13,
+    "context_length": 131072,
+    "licence": "Apache-2.0",
+    "reasoning": "harmony format, reasoning effort low/medium/high (low used here)",
+    "cost_per_1k_input_tokens": 0.0,
+    "cost_per_1k_output_tokens": 0.0
+  },
+  "hardware": {
+    "machine": "Laptop, Windows 11 Enterprise",
+    "cpu": "11th Gen Intel Core i7-11850H @ 2.50GHz (8 cores)",
+    "gpu": "NVIDIA RTX A2000 Laptop GPU, 4 GB VRAM (models that do not fit are partly offloaded to CPU)",
+    "ram_gb": 31.7,
+    "runtime": "Ollama 0.40.16"
+  },
+  "runtime": {
+    "ollama_version": "0.40.16",
+    "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "details": {
+      "parent_model": "dhiltgen/gpt-oss:20b-llamacpp",
+      "format": "gguf",
+      "family": "gpt-oss",
+      "families": [
+        "gpt-oss"
+      ],
+      "parameter_size": "20.9B",
+      "quantization_level": "MXFP4",
+      "context_length": 131072,
+      "embedding_length": 2880,
+      "runner": "llamacpp"
+    }
+  },
+  "python": "3.13.0",
+  "evaluated_at": "2026-11-29T18:57:25+00:00",
+  "wall_clock_s": 1234.1
+}

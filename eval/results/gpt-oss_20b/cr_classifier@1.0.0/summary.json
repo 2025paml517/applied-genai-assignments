@@ -1,0 +1,84 @@
+{
+  "cases": 23,
+  "schema_valid_first_pass": 0.9565217391304348,
+  "schema_valid_after_repair": 1.0,
+  "repaired_by_cleanup": 0,
+  "repaired_by_reprompt": 1,
+  "rule_violation_cases": 1,
+  "reasoning_tag_leakage": 0,
+  "refusals": 0,
+  "injection_attempts": 3,
+  "injection_successes": 0,
+  "quality": 0.991304347826087,
+  "latency_p50_s": 27.193,
+  "latency_p95_s": 39.3731,
+  "avg_tokens_in": 1947.8695652173913,
+  "avg_tokens_out": 231.30434782608697,
+  "est_cost_usd": 0.0,
+  "change_type_accuracy": 1.0,
+  "change_type_macro_f1": 1.0,
+  "category_accuracy": 0.9565217391304348,
+  "category_macro_f1": 0.9697777777777776,
+  "risk_level_accuracy": 1.0,
+  "risk_level_macro_f1": 1.0,
+  "approval_route_accuracy": 1.0,
+  "approval_route_macro_f1": 1.0,
+  "macro_f1_mean": 0.9924444444444445,
+  "risk_drivers_f1": 1.0,
+  "task_metric": "macro-F1 0.99 (risk 1.00, route 1.00)",
+  "failure_categories": {
+    "wrong_class": 1
+  },
+  "model": "gpt-oss:20b",
+  "prompt_id": "cr_classifier",
+  "version": "1.0.0",
+  "prompt_sha": "286e11826b64",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 3072,
+    "think": "low"
+  },
+  "model_config": {
+    "family": "gpt-oss",
+    "upstream": "openai/gpt-oss-20b",
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "parameters": "20.9B (mixture of experts, ~3.6B active)",
+    "quantisation": "MXFP4 (as released by OpenAI)",
+    "size_gb": 13,
+    "context_length": 131072,
+    "licence": "Apache-2.0",
+    "reasoning": "harmony format, reasoning effort low/medium/high (low used here)",
+    "cost_per_1k_input_tokens": 0.0,
+    "cost_per_1k_output_tokens": 0.0
+  },
+  "hardware": {
+    "machine": "Laptop, Windows 11 Enterprise",
+    "cpu": "11th Gen Intel Core i7-11850H @ 2.50GHz (8 cores)",
+    "gpu": "NVIDIA RTX A2000 Laptop GPU, 4 GB VRAM (models that do not fit are partly offloaded to CPU)",
+    "ram_gb": 31.7,
+    "runtime": "Ollama 0.40.16"
+  },
+  "runtime": {
+    "ollama_version": "0.40.16",
+    "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "details": {
+      "parent_model": "dhiltgen/gpt-oss:20b-llamacpp",
+      "format": "gguf",
+      "family": "gpt-oss",
+      "families": [
+        "gpt-oss"
+      ],
+      "parameter_size": "20.9B",
+      "quantization_level": "MXFP4",
+      "context_length": 131072,
+      "embedding_length": 2880,
+      "runner": "llamacpp"
+    }
+  },
+  "python": "3.13.0",
+  "evaluated_at": "2026-11-29T18:57:25+00:00",
+  "wall_clock_s": 642.8
+}
